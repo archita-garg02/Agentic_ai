@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+pandas
+pymongo
+python-dotenv
+streamlit
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+chromadb
